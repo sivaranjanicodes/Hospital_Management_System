@@ -1,0 +1,35 @@
+.doctor-table-section{
+    padding:50px;
+    background:#f4f9fc;
+}
+
+.doctor-table-section h1{
+    text-align:center;
+    color:#c2185b;
+    margin-bottom:30px;
+    font-size:40px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+th{
+    background:#9e1d3f;
+    color:white;
+    padding:15px;
+    font-size:18px;
+}
+
+td{
+    padding:15px;
+    text-align:center;
+    border-bottom:1px solid #ddd;
+}
+
+tr:hover{
+    background:#f1f1f1;
+}

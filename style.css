@@ -1,0 +1,56 @@
+.appointment-section{
+    padding:50px;
+    background:#f4f9fc;
+}
+
+.appointment-section h1{
+    text-align:center;
+    color:#a2193b;
+    margin-bottom:40px;
+    font-size:40px;
+}
+
+.appointment-container{
+    display:flex;
+    gap:40px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.appointment-form{
+    background:white;
+    padding:40px;
+    border-radius:10px;
+    width:400px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.appointment-form form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.appointment-form input,
+.appointment-form select,
+.appointment-form textarea{
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:16px;
+}
+
+.appointment-form button{
+    background:#a81c3f;
+    color:white;
+    padding:12px;
+    border:none;
+    border-radius:5px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+.appointment-form button:hover{
+    background:#9c1b4b;
+}
+

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Appointment</title>
+        <link rel="icon" href="HP icon.jpg">
+
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+         <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        nav{
+            background-color:#8b1e37;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:15px 40px;
+        }
+
+        .logo{
+            display:flex;
+            align-items:center;
+            gap:15px;
+        }
+
+        .logo img{
+            width:70px;
+            height:70px;
+        }
+
+        .logo-text h2{
+            color:white;
+            font-size:30px;
+        }
+
+        .logo-text h3{
+            color:white;
+            font-size:18px;
+        }
+
+        .logo-text p{
+            color:white;
+            font-size:13px;
+        }
+
+        nav ul{
+            list-style:none;
+            display:flex;
+            gap:30px;
+        }
+
+        nav ul li a{
+            text-decoration:none;
+            color:white;
+            font-size:18px;
+            font-weight:bold;
+        }
+
+        nav ul li a:hover{
+            color:#b8f2ff;
+        }
+
+    </style>
+
+        <nav>
+
+        <div class="logo">
+
+            <img src="HP icon.jpg" alt="Logo">
+
+            <div class="logo-text">
+                <h2>Health Paradise</h2>
+                <h3>Multispeciality Hospital</h3>
+                <p>"A Paradise For Better Living"</p>
+            </div>
+
+        </div>
+
+        <ul>
+            <li><a href="index1.html">Home</a></li>
+            <li><a href="appoint.html">Appointment</a></li>
+            <li><a href="about us.html">About Us</a></li>
+        </ul>
+
+    </nav>
+
+    <section class="appointment-section">
+        <h1>Book an appointment</h1>
+        <div class="appointment-container">
+            <div class="appointment-form">
+                <form>
+                    <table>
+                    <lable><h3>Enter Name:</h3></lable>
+                    <input type="name">
+                    <lable><h3>Enter DOB:</h3></lable>
+                    <input type="date">
+                    <h3>Select gender:</h3>
+                    
+                    <lable>Male</lable><input type="radio" name="gender">
+                    <lable>Female</lable><input type="radio" name="gender">
+                    <lable>Others</lable><input type="radio" name="gender">
+                    
+                    
+
+                    <lable><h3>Enter Phone number:</h3></lable>
+                    <input type="number">
+                    <lable><h3>Enter Email:</h3></lable>
+                    <input type="email">
+
+                    <lable><h3>Select Department:</h3></lable>
+                    <select>
+                        <option>Cardiology</option>
+                        <option>Neurology</option>
+                        <option>Orthology</option>
+                        <option>Gynocology</option>
+                        <option>Orthopaedics</option>
+                        <option>Ophthalmology</option>
+                        <option>Pediatrics</option>
+                        <option>Dermatology</option>
+                        <option>ENT</option>
+                        <option>Psychiatry</option>
+                        <option>Oncology</option>
+                        <option>Nephrology & Urology</option>
+                        <option>Endocrinology</option>
+                        <option>Pulmonary</option>
+                        <option>Gastroeterology</option>
+                        <option>Hematology</option>
+                    </select>
+                    <textarea cols="2" rows="5">Describe your problem</textarea>
+                    <button type="button" onclick="showMessage()">Request Appointment</button>
+                    
+
+                </form>
+            </div>
+        
+         
+        </div> 
+    </section>
+    
+    <script>
+        function showMessage(){
+            alert("Appointment was successfully sent!");
+        }
+    </script>
+
+         
+
+    </body>
+
+</html>
